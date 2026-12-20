@@ -12,5 +12,5 @@ window.PORTAL_CONFIG = {
   // Optionnel : collez ici votre Webhook Make.com / n8n / Zapier / Google Apps Script
   // pour enregistrer automatiquement chaque prospect dans Google Sheets / Notion
   WEBHOOK_URL: "",
-  PDF_FILENAME: "Plaquette_Corporate_Marrakech.pdf"
+  PDF_FILENAME: "pro.pdf"
 };
