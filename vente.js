@@ -103,7 +103,31 @@
       btnSubmit: "Envoyer ma demande d'acquisition sur WhatsApp",
       resReady: "Votre fiche acquéreur est prête :",
       btnOpenWa: "Ouvrir WhatsApp maintenant",
-      btnCopy: "Copier"
+      btnCopy: "Copier",
+      coraliaProx1: "4 min Al Mazar / Carrefour",
+      coraliaProx2: "6 min Aéroport",
+      coraliaProx3: "10 min Hivernage",
+      duplexProx1: "5 min Guéliz",
+      duplexProx2: "8 min Sidi Ghanem",
+      duplexProx3: "Accès Route de Casa",
+      calcTitle: "Simulateur de Rendement Locatif",
+      calcSub: "Estimez votre revenu annuel et rentabilité selon le mode d'exploitation choisi.",
+      calcLblProp: "Actif sélectionné",
+      calcLblStrat: "Stratégie d'exploitation",
+      calcPrice: "Prix affiché (Négociable)",
+      calcAnnual: "Revenu locatif annuel estimé",
+      calcYield: "Rendement brut estimé",
+      faqTitle: "Questions Fréquentes Acquéreurs & MRE",
+      faqSub: "Sécurité juridique, achat depuis l'étranger et négociation directe.",
+      faq1Q: "Les biens disposent-ils d'un Titre Foncier individuel (ANCFCC) ?",
+      faq1A: "Oui, les deux biens sont titrés (Melk / Titre Foncier) et éligibles aux acheteurs marocains, MRE et investisseurs étrangers avec acte notarié.",
+      faq2Q: "Comment fonctionne l'achat depuis l'étranger (MRE ou Étrangers) ?",
+      faq2A: "L'acquisition peut se faire par compte en Dirhams Convertibles (garantissant le rapatriement du capital et de la plus-value) et à distance via procuration notariale ou consulaire si besoin.",
+      faq3Q: "Le mobilier et l'électroménager sont-ils inclus dans le prix ?",
+      faq3A: "Oui, les deux propriétés sont vendues 100% meublées et équipées, prêtes à être mises en location ou habitées dès la signature.",
+      faq4Q: "Y a-t-il une marge de négociation pour l'achat des 2 biens ensemble ?",
+      faq4A: "Oui, les prix (2,2M MAD et 2,3M MAD) sont négociables directement avec le propriétaire pour toute offre sérieuse ou acquisition groupée.",
+      floatCall: "Appeler"
     },
     ar: {
       brandSub: "فرص الشراء والاستثمار العقاري",
@@ -176,7 +200,31 @@
       btnSubmit: "إرسال طلب الشراء عبر واتساب",
       resReady: "بطاقة طلب الشراء جاهزة:",
       btnOpenWa: "فتح واتساب الآن",
-      btnCopy: "نسخ"
+      btnCopy: "نسخ",
+      coraliaProx1: "4 د المزار / كارفور",
+      coraliaProx2: "6 د المطار",
+      coraliaProx3: "10 د هيفرناج",
+      duplexProx1: "5 د جليز",
+      duplexProx2: "8 د سيدي غانم",
+      duplexProx3: "طريق الدار البيضاء",
+      calcTitle: "حاسبة العائد الاستثماري",
+      calcSub: "قدّر الدخل السنوي ونسبة العائد حسب نمط الاستغلال العقاري.",
+      calcLblProp: "العقار المختار",
+      calcLblStrat: "استراتيجية الاستغلال",
+      calcPrice: "السعر المعروض (قابل للتفاوض)",
+      calcAnnual: "الدخل الكرائي السنوي المقدر",
+      calcYield: "العائد الإجمالي المقدر",
+      faqTitle: "الأسئلة الشائعة للمشترين ومغاربة العالم",
+      faqSub: "الأمان القانوني، الشراء من الخارج، والتفاوض المباشر مع المالك.",
+      faq1Q: "هل العقاران محفظان برسوم عقارية مستقلة؟",
+      faq1A: "نعم، العقاران محفظان (Titre Foncier) ومتاحان للمغاربة ومغاربة العالم والأجانب عبر عقد توثيقي رسمي.",
+      faq2Q: "كيف يتم الشراء من الخارج (MRE أو أجانب)؟",
+      faq2A: "يمكن الشراء عبر حساب بالدرهم القابل للتحويل (يضمن قانونياً إرجاع رأس المال والأرباح للخارج)، وعن بُعد عبر وكالة رسمية عند الحاجة.",
+      faq3Q: "هل الأثاث والتجهيزات مشمولة في ثمن البيع؟",
+      faq3A: "نعم، العقاران يباعان مفروشين ومجهزين بالكامل، جاهزين للسكن أو للكراء من اليوم الأول.",
+      faq4Q: "هل هناك مرونة في التفاوض عند شراء العقارين معاً؟",
+      faq4A: "نعم، الأسعار قابلة للتفاوض المباشر مع المالك لكل عرض جاد أو شراء مزدوج.",
+      floatCall: "اتصل الآن"
     },
     en: {
       brandSub: "Real Estate Acquisition & Investment",
@@ -249,7 +297,31 @@
       btnSubmit: "Send Acquisition Request on WhatsApp",
       resReady: "Your buyer dossier is ready:",
       btnOpenWa: "Open WhatsApp Now",
-      btnCopy: "Copy"
+      btnCopy: "Copy",
+      coraliaProx1: "4 min Al Mazar / Carrefour",
+      coraliaProx2: "6 min Airport",
+      coraliaProx3: "10 min Hivernage",
+      duplexProx1: "5 min Guéliz",
+      duplexProx2: "8 min Sidi Ghanem",
+      duplexProx3: "Casablanca Rd Access",
+      calcTitle: "Rental Yield Simulator",
+      calcSub: "Estimate annual rental income and gross yield based on your investment strategy.",
+      calcLblProp: "Selected Asset",
+      calcLblStrat: "Rental Strategy",
+      calcPrice: "Asking Price (Negotiable)",
+      calcAnnual: "Estimated Annual Gross Income",
+      calcYield: "Estimated Gross Yield",
+      faqTitle: "Buyer & International Investor FAQ",
+      faqSub: "Freehold title security, remote purchase, and direct negotiation.",
+      faq1Q: "Do both properties have individual Freehold Titles (Titre Foncier)?",
+      faq1A: "Yes, both assets carry full ANCFCC freehold land titles and are eligible for Moroccan, MRE, and foreign buyers via notary.",
+      faq2Q: "How does purchasing from abroad work for foreign buyers & MRE?",
+      faq2A: "Funding via a Convertible Dirham bank account guarantees legal repatriation of capital and gains, and transactions can be completed remotely via Power of Attorney.",
+      faq3Q: "Are furniture and appliances included in the sale price?",
+      faq3A: "Yes, both properties are sold 100% furnished and equipped, ready for immediate rental income or personal use.",
+      faq4Q: "Is there negotiation flexibility for acquiring both properties?",
+      faq4A: "Yes, prices (2.2M MAD & 2.3M MAD) are negotiable directly with the owner for serious offers or dual-asset buyers.",
+      floatCall: "Call Now"
     }
   };
 
@@ -309,6 +381,19 @@
     document.getElementById("duplexPriceMain").textContent = isAr ? "2,300,000 درهم" : "2 300 000 MAD";
     document.getElementById("summaryPriceCoralia").textContent = isAr ? "2,200,000 درهم" : "2 200 000 MAD";
     document.getElementById("summaryPriceDuplex").textContent = isAr ? "2,300,000 درهم" : "2 300 000 MAD";
+    if (document.getElementById("invProp")) {
+      const prop = document.getElementById("invProp").value;
+      const strat = document.getElementById("invStrategy").value;
+      const price = prop === "coralia" ? 2200000 : 2300000;
+      const annual = prop === "coralia"
+        ? (strat === "corp" ? 144000 : 192000)
+        : (strat === "corp" ? 156000 : 225000);
+      const unit = isAr ? " درهم" : " MAD";
+      const yr = isAr ? " / سنة" : (lang === "en" ? " / yr" : " / an");
+      document.getElementById("invPriceOut").textContent = price.toLocaleString("fr-FR") + unit;
+      document.getElementById("invAnnualOut").textContent = annual.toLocaleString("fr-FR") + unit + yr;
+      document.getElementById("invYieldOut").textContent = ((annual / price) * 100).toFixed(2) + " %" + yr;
+    }
   }
 
   renderGallery("coralia");
@@ -379,9 +464,32 @@
     });
   });
 
+  function updateInvCalc() {
+    const prop = document.getElementById("invProp").value;
+    const strat = document.getElementById("invStrategy").value;
+    const price = prop === "coralia" ? 2200000 : 2300000;
+    const annual = prop === "coralia"
+      ? (strat === "corp" ? 144000 : 192000)
+      : (strat === "corp" ? 156000 : 225000);
+    const yieldPct = ((annual / price) * 100).toFixed(2);
+    const unit = currentLang === "ar" ? " درهم" : " MAD";
+    const yr = currentLang === "ar" ? " / سنة" : (currentLang === "en" ? " / yr" : " / an");
+    document.getElementById("invPriceOut").textContent = price.toLocaleString("fr-FR") + unit;
+    document.getElementById("invAnnualOut").textContent = annual.toLocaleString("fr-FR") + unit + yr;
+    document.getElementById("invYieldOut").textContent = yieldPct + " %" + yr;
+  }
+  ["invProp", "invStrategy"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("change", updateInvCalc);
+  });
+  updateInvCalc();
+
   document.getElementById("saleForm").addEventListener("submit", (e) => {
     e.preventDefault();
     const cfg = getRuntimeConfig();
+    const params = new URLSearchParams(window.location.search);
+    const utmSource = params.get("utm_source") || "direct";
+    const utmCampaign = params.get("utm_campaign") || "";
     const prop = document.getElementById("property").value;
     const fin = document.getElementById("financing").value;
     const buyer = document.getElementById("buyerName").value.trim();
@@ -399,8 +507,9 @@
       "• *Financement :* " + fin,
       "• *Objectif :* " + goal,
       "• *Proposition / Budget :* " + offer,
-      "• *Notes :* " + notes
-    ].join("\n");
+      "• *Notes :* " + notes,
+      utmSource !== "direct" ? ("• *Source :* " + utmSource + (utmCampaign ? " / " + utmCampaign : "")) : ""
+    ].filter(Boolean).join("\n");
 
     if (cfg.WEBHOOK_URL) {
       fetch(cfg.WEBHOOK_URL, {

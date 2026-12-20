@@ -138,6 +138,12 @@
                 <div class="spec-pill" data-i18n="poolLabel">Piscine &amp; Jardin</div>
               </div>
 
+              <div class="proximity-row">
+                <span class="prox-tag" data-i18n="coraliaProx1">4 min Al Mazar / Carrefour</span>
+                <span class="prox-tag" data-i18n="coraliaProx2">6 min Aéroport</span>
+                <span class="prox-tag" data-i18n="coraliaProx3">10 min Hivernage</span>
+              </div>
+
               <p class="prop-desc" data-i18n="coraliaDesc">
                 Appartement lumineux au 3ème étage avec double salon climatisé, cuisine moderne équipée et grande terrasse. Idéal pour cadres en mission près de l'Agdal, l'Ourika, les hôtels ou l'aéroport.
               </p>
@@ -189,6 +195,12 @@
                 <div class="spec-pill" data-i18n="poolLabel">Piscine &amp; Jardin</div>
               </div>
 
+              <div class="proximity-row">
+                <span class="prox-tag" data-i18n="duplexProx1">5 min Guéliz</span>
+                <span class="prox-tag" data-i18n="duplexProx2">8 min Sidi Ghanem</span>
+                <span class="prox-tag" data-i18n="duplexProx3">Accès Route de Casa</span>
+              </div>
+
               <p class="prop-desc" data-i18n="duplexDesc">
                 Duplex haut standing avec terrasse à 5–10 min de Guéliz et proche de la zone industrielle Sidi Ghanem &amp; route de Casablanca. Cuisine suréquipée (lave-vaisselle, lave-linge, hotte, four), double salon et suite parentale.
               </p>
@@ -206,6 +218,64 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROI Corporate Savings Calculator -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="calcTitle">Simulateur d'Économies Entreprise (vs Hôtel 4★)</h2>
+            <p data-i18n="calcSub">Comparez immédiatement le coût d'hébergement de vos cadres à l'hôtel avec nos résidences corporate.</p>
+          </div>
+        </div>
+        <div class="calc-card">
+          <div class="calc-controls">
+            <div class="field">
+              <label for="calcProp" data-i18n="calcLblProp">Résidence choisie</label>
+              <select id="calcProp">
+                <option value="12000">Appartement Coralia (12 000 MAD / mois)</option>
+                <option value="13000">Duplex Palmeraie Gates (≈ 13 000 MAD / mois)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="calcStaff" data-i18n="calcLblStaff">Nombre de cadres (2 ch. dispo)</label>
+                <select id="calcStaff">
+                  <option value="1">1 Cadre / Directeur</option>
+                  <option value="2" selected>2 Cadres / Ingénieurs</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="calcMonths" data-i18n="calcLblMonths">Durée de la mission</label>
+                <select id="calcMonths">
+                  <option value="6">6 mois</option>
+                  <option value="12" selected>12 mois</option>
+                  <option value="24">24 mois</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="calc-stat">
+              <span data-i18n="calcHotel">Coût estimé Hôtel 4★ (1 100 MAD/nuit/pers)</span>
+              <strong id="calcHotelCost">792 000 MAD</strong>
+            </div>
+            <div class="calc-stat">
+              <span data-i18n="calcCorp">Coût Résidence Corporate</span>
+              <strong id="calcCorpCost">144 000 MAD</strong>
+            </div>
+            <div class="calc-stat">
+              <span data-i18n="calcPerPerson">Coût par cadre / mois</span>
+              <strong id="calcPerCapita">6 000 MAD</strong>
+            </div>
+            <div class="calc-stat highlight">
+              <span data-i18n="calcSaved">Économie nette pour l'entreprise</span>
+              <strong id="calcTotalSaved">+648 000 MAD</strong>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -240,6 +310,36 @@
             <h4 data-i18n="g4Title">Stabilité &amp; Visite 24h</h4>
             <p data-i18n="g4Desc">Engagement longue durée garanti (12 à 24 mois+) avec paiement trimestriel ou semestriel simplifié.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corporate FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="faqTitle">Questions Fréquentes des Entreprises</h2>
+            <p data-i18n="faqSub">Tout ce que les DRH et DAF vérifient avant de signer un bail société.</p>
+          </div>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1Q">Le contrat est-il établi au nom de la société avec quittance / facture ?</summary>
+            <p data-i18n="faq1A">Oui. Le bail est signé directement au nom de votre entreprise (personne morale) avec mention du ou des collaborateurs occupants, accompagné d'un état des lieux illustré et de quittances conformes pour votre comptabilité.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Quelles sont les modalités de paiement et de caution ?</summary>
+            <p data-i18n="faq2A">Paiement par virement bancaire mensuel, trimestriel ou semestriel selon vos procédures internes, avec un dépôt de garantie de 2 mois restituable en fin de bail.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Peut-on équiper un espace bureau et la fibre optique avant l'arrivée ?</summary>
+            <p data-i18n="faq3A">Oui. Les deux logements sont clé en main et nous pouvons installer ou configurer un coin bureau ergonomique et la fibre optique avant l'entrée de votre cadre.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Quel est le délai pour visiter et emménager ?</summary>
+            <p data-i18n="faq4A">Les deux biens sont disponibles immédiatement. Une visite physique ou vidéo en direct peut être organisée sous 24 heures via WhatsApp ou appel direct.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -381,6 +481,11 @@
       </div>
     </div>
   </footer>
+
+  <div class="floating-cta" aria-label="Contact rapide">
+    <a href="tel:+212666678168" class="f-call" dir="ltr" data-i18n="floatCall">Appeler</a>
+    <a href="https://wa.me/212699955575" target="_blank" class="f-wa">WhatsApp</a>
+  </div>
 
   <!-- Lightbox Modal -->
   <div class="modal-backdrop" id="lightboxModal">

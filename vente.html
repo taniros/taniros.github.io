@@ -135,6 +135,12 @@
                 <div class="spec-pill" data-i18n="poolLabel">Piscine &amp; Jardin</div>
               </div>
 
+              <div class="proximity-row">
+                <span class="prox-tag" data-i18n="coraliaProx1">4 min Al Mazar / Carrefour</span>
+                <span class="prox-tag" data-i18n="coraliaProx2">6 min Aéroport</span>
+                <span class="prox-tag" data-i18n="coraliaProx3">10 min Hivernage</span>
+              </div>
+
               <p class="prop-desc" data-i18n="coraliaDesc">
                 Actif patrimonial sur l'un des boulevards les plus prisés de Marrakech. Fort potentiel locatif longue durée (12 000 MAD/mois, soit ~6.55% brut/an) ou saisonnier haut de gamme.
               </p>
@@ -185,6 +191,12 @@
                 <div class="spec-pill" data-i18n="poolLabel">Piscine &amp; Jardin</div>
               </div>
 
+              <div class="proximity-row">
+                <span class="prox-tag" data-i18n="duplexProx1">5 min Guéliz</span>
+                <span class="prox-tag" data-i18n="duplexProx2">8 min Sidi Ghanem</span>
+                <span class="prox-tag" data-i18n="duplexProx3">Accès Route de Casa</span>
+              </div>
+
               <p class="prop-desc" data-i18n="duplexDesc">
                 Duplex spacieux de 130 m² avec terrasse à 5–10 min de Guéliz. Potentiel locatif corporate ~1 300 $/mois (~6.78% brut/an). Finitions modernes, cuisine complète, piscine et garage sous-sol inclus.
               </p>
@@ -202,6 +214,80 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Investment Yield Simulator -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="calcTitle">Simulateur de Rendement Locatif</h2>
+            <p data-i18n="calcSub">Estimez votre revenu annuel et rentabilité selon le mode d'exploitation choisi.</p>
+          </div>
+        </div>
+        <div class="calc-card">
+          <div class="calc-controls">
+            <div class="field">
+              <label for="invProp" data-i18n="calcLblProp">Actif sélectionné</label>
+              <select id="invProp">
+                <option value="coralia">Appartement Coralia (2 200 000 MAD)</option>
+                <option value="duplex">Duplex Palmeraie Gates (2 300 000 MAD)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="invStrategy" data-i18n="calcLblStrat">Stratégie d'exploitation</label>
+              <select id="invStrategy">
+                <option value="corp">Location Corporate Longue Durée (12 mois/an)</option>
+                <option value="hybrid">Location Saisonnière Premium (≈ 70% occupation)</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="calc-stat">
+              <span data-i18n="calcPrice">Prix affiché (Négociable)</span>
+              <strong id="invPriceOut">2 200 000 MAD</strong>
+            </div>
+            <div class="calc-stat">
+              <span data-i18n="calcAnnual">Revenu locatif annuel estimé</span>
+              <strong id="invAnnualOut">144 000 MAD / an</strong>
+            </div>
+            <div class="calc-stat highlight">
+              <span data-i18n="calcYield">Rendement brut estimé</span>
+              <strong id="invYieldOut">6.55 % / an</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buyer FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="faqTitle">Questions Fréquentes Acquéreurs &amp; MRE</h2>
+            <p data-i18n="faqSub">Sécurité juridique, achat depuis l'étranger et négociation directe.</p>
+          </div>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1Q">Les biens disposent-ils d'un Titre Foncier individuel (ANCFCC) ?</summary>
+            <p data-i18n="faq1A">Oui, les deux biens sont titrés (Melk / Titre Foncier) et éligibles aux acheteurs marocains, MRE et investisseurs étrangers avec acte notarié.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Comment fonctionne l'achat depuis l'étranger (MRE ou Étrangers) ?</summary>
+            <p data-i18n="faq2A">L'acquisition peut se faire par compte en Dirhams Convertibles (garantissant le rapatriement du capital et de la plus-value) et à distance via procuration notariale ou consulaire si besoin.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Le mobilier et l'électroménager sont-ils inclus dans le prix ?</summary>
+            <p data-i18n="faq3A">Oui, les deux propriétés sont vendues 100% meublées et équipées, prêtes à être mises en location ou habitées dès la signature.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Y a-t-il une marge de négociation pour l'achat des 2 biens ensemble ?</summary>
+            <p data-i18n="faq4A">Oui, les prix (2,2M MAD et 2,3M MAD) sont négociables directement avec le propriétaire pour toute offre sérieuse ou acquisition groupée.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -341,6 +427,11 @@
       </div>
     </div>
   </footer>
+
+  <div class="floating-cta" aria-label="Contact rapide">
+    <a href="tel:+212666678168" class="f-call" dir="ltr" data-i18n="floatCall">Appeler</a>
+    <a href="https://wa.me/212699955575" target="_blank" class="f-wa">WhatsApp</a>
+  </div>
 
   <div class="modal-backdrop" id="lightboxModal">
     <div class="lightbox-content">

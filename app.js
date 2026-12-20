@@ -112,7 +112,33 @@
       btnSubmit: "Générer & Envoyer sur WhatsApp",
       resReady: "Votre fiche qualifiée est prête :",
       btnOpenWa: "Ouvrir WhatsApp maintenant",
-      btnCopy: "Copier le message"
+      btnCopy: "Copier le message",
+      coraliaProx1: "4 min Al Mazar / Carrefour",
+      coraliaProx2: "6 min Aéroport",
+      coraliaProx3: "10 min Hivernage",
+      duplexProx1: "5 min Guéliz",
+      duplexProx2: "8 min Sidi Ghanem",
+      duplexProx3: "Accès Route de Casa",
+      calcTitle: "Simulateur d'Économies Entreprise (vs Hôtel 4★)",
+      calcSub: "Comparez immédiatement le coût d'hébergement de vos cadres à l'hôtel avec nos résidences corporate.",
+      calcLblProp: "Résidence choisie",
+      calcLblStaff: "Nombre de cadres (2 ch. dispo)",
+      calcLblMonths: "Durée de la mission",
+      calcHotel: "Coût estimé Hôtel 4★ (1 100 MAD/nuit/pers)",
+      calcCorp: "Coût Résidence Corporate",
+      calcPerPerson: "Coût par cadre / mois",
+      calcSaved: "Économie nette pour l'entreprise",
+      faqTitle: "Questions Fréquentes des Entreprises",
+      faqSub: "Tout ce que les DRH et DAF vérifient avant de signer un bail société.",
+      faq1Q: "Le contrat est-il établi au nom de la société avec quittance / facture ?",
+      faq1A: "Oui. Le bail est signé directement au nom de votre entreprise (personne morale) avec mention du ou des collaborateurs occupants, accompagné d'un état des lieux illustré et de quittances conformes pour votre comptabilité.",
+      faq2Q: "Quelles sont les modalités de paiement et de caution ?",
+      faq2A: "Paiement par virement bancaire mensuel, trimestriel ou semestriel selon vos procédures internes, avec un dépôt de garantie de 2 mois restituable en fin de bail.",
+      faq3Q: "Peut-on équiper un espace bureau et la fibre optique avant l'arrivée ?",
+      faq3A: "Oui. Les deux logements sont clé en main et nous pouvons installer ou configurer un coin bureau ergonomique et la fibre optique avant l'entrée de votre cadre.",
+      faq4Q: "Quel est le délai pour visiter et emménager ?",
+      faq4A: "Les deux biens sont disponibles immédiatement. Une visite physique ou vidéo en direct peut être organisée sous 24 heures via WhatsApp ou appel direct.",
+      floatCall: "Appeler"
     },
     ar: {
       brandSub: "إقامات الشركات طويلة الأمد",
@@ -194,7 +220,33 @@
       btnSubmit: "تجهيز الطلب والإرسال عبر واتساب",
       resReady: "تم تجهيز بطاقة طلبك بنجاح:",
       btnOpenWa: "فتح واتساب الآن",
-      btnCopy: "نسخ نص الطلب"
+      btnCopy: "نسخ نص الطلب",
+      coraliaProx1: "4 د المزار / كارفور",
+      coraliaProx2: "6 د المطار",
+      coraliaProx3: "10 د هيفرناج",
+      duplexProx1: "5 د جليز",
+      duplexProx2: "8 د سيدي غانم",
+      duplexProx3: "طريق الدار البيضاء",
+      calcTitle: "حاسبة توفير الشركة (مقارنة بالفندق 4★)",
+      calcSub: "احسب فوراً المبلغ الذي توفره شركتك مقارنة بإقامة الموظفين في الفنادق.",
+      calcLblProp: "العقار المختار",
+      calcLblStaff: "عدد الأطر / المهندسين (غرفتان)",
+      calcLblMonths: "مدة المهمة",
+      calcHotel: "تكلفة الفندق التقديرية (1,100 درهم/ليلة/فرد)",
+      calcCorp: "تكلفة السكن الوظيفي لدينا",
+      calcPerPerson: "التكلفة للفرد / شهر",
+      calcSaved: "صافي التوفير للشركة",
+      faqTitle: "الأسئلة الشائعة للشركات",
+      faqSub: "كل ما يهم مدراء الموارد البشرية والمالية قبل توقيع العقد.",
+      faq1Q: "هل يُحرّر العقد باسم الشركة مع وصل أو فاتورة رسمية؟",
+      faq1A: "نعم. يتم توقيع عقد الكراء مباشرة باسم الشركة مع ذكر أسماء المستفيدين، مرفقاً بمحضر معاينة مصوّر ووصلات/فواتير قانونية للمحاسبة.",
+      faq2Q: "ما هي شروط الأداء والضمان؟",
+      faq2A: "الأداء عبر تحويل بنكي شهرياً أو كل 3 أو 6 أشهر حسب نظام شركتكم، مع ضمان شهرين يُسترجع عند نهاية العقد.",
+      faq3Q: "هل يمكن تجهيز ركن مكتب والإنترنت السريع قبل الدخول؟",
+      faq3A: "نعم، العقاران جاهزان للمفتاح ويمكننا تركيب ركن مكتب مريح والألياف البصرية قبل وصول موظفيكم.",
+      faq4Q: "كم يستغرق حجز الزيارة والتسليم؟",
+      faq4A: "العقاران متاحان فوراً، ويمكن تنظيم زيارة ميدانية أو عبر الفيديو خلال 24 ساعة عبر واتساب أو الهاتف.",
+      floatCall: "اتصل الآن"
     },
     en: {
       brandSub: "Long-Term Corporate Housing",
@@ -276,7 +328,33 @@
       btnSubmit: "Generate & Send via WhatsApp",
       resReady: "Your qualified dossier is ready:",
       btnOpenWa: "Open WhatsApp Now",
-      btnCopy: "Copy Message"
+      btnCopy: "Copy Message",
+      coraliaProx1: "4 min Al Mazar / Carrefour",
+      coraliaProx2: "6 min Airport",
+      coraliaProx3: "10 min Hivernage",
+      duplexProx1: "5 min Guéliz",
+      duplexProx2: "8 min Sidi Ghanem",
+      duplexProx3: "Casablanca Rd Access",
+      calcTitle: "Corporate Savings Calculator (vs 4★ Hotel)",
+      calcSub: "Instantly compare hotel accommodation costs for your executives against our corporate residences.",
+      calcLblProp: "Selected Residence",
+      calcLblStaff: "Number of Executives (2BR)",
+      calcLblMonths: "Assignment Duration",
+      calcHotel: "Estimated 4★ Hotel Cost (1,100 MAD/night/person)",
+      calcCorp: "Corporate Residence Total",
+      calcPerPerson: "Cost per executive / month",
+      calcSaved: "Net Company Savings",
+      faqTitle: "Corporate & HR Frequently Asked Questions",
+      faqSub: "Everything HR and Finance teams check before signing a company lease.",
+      faq1Q: "Is the lease signed in the company's name with official receipts?",
+      faq1A: "Yes. The lease is issued directly to your legal entity with occupant details, a photo-documented inventory, and official receipts/invoicing.",
+      faq2Q: "What are the payment and security deposit terms?",
+      faq2A: "Bank transfer monthly, quarterly, or semi-annually to fit your finance workflow, with a refundable 2-month security deposit.",
+      faq3Q: "Can a home office desk and fiber internet be set up before move-in?",
+      faq3A: "Yes. Both residences are turnkey and we can arrange a work desk and fiber optic internet prior to arrival.",
+      faq4Q: "How quickly can we schedule a viewing and move in?",
+      faq4A: "Both properties are available immediately. An in-person or live video tour can be arranged within 24 hours.",
+      floatCall: "Call Now"
     }
   };
 
@@ -371,6 +449,19 @@
     });
 
     updatePricingMode();
+    if (document.getElementById("calcProp")) {
+      const monthly = Number(document.getElementById("calcProp").value || 12000);
+      const staff = Number(document.getElementById("calcStaff").value || 2);
+      const months = Number(document.getElementById("calcMonths").value || 12);
+      const hotelTotal = 1100 * 30 * staff * months;
+      const corpTotal = monthly * months;
+      const unit = lang === "ar" ? " درهم" : " MAD";
+      const fmt = (n) => n.toLocaleString("fr-FR") + unit;
+      document.getElementById("calcHotelCost").textContent = fmt(hotelTotal);
+      document.getElementById("calcCorpCost").textContent = fmt(corpTotal);
+      document.getElementById("calcPerCapita").textContent = fmt(Math.round(monthly / staff));
+      document.getElementById("calcTotalSaved").textContent = "+" + fmt(hotelTotal - corpTotal);
+    }
   }
 
   function updateLiveScore() {
@@ -491,10 +582,35 @@
   document.getElementById("intent").addEventListener("change", updateLiveScore);
   document.getElementById("duration").addEventListener("change", updateLiveScore);
 
-  // Form submit -> Automated Qualification + Webhook + WhatsApp
+  // Corporate ROI Calculator
+  function updateCorporateCalc() {
+    const monthly = Number(document.getElementById("calcProp").value || 12000);
+    const staff = Number(document.getElementById("calcStaff").value || 2);
+    const months = Number(document.getElementById("calcMonths").value || 12);
+    const hotelTotal = 1100 * 30 * staff * months;
+    const corpTotal = monthly * months;
+    const saved = hotelTotal - corpTotal;
+    const perCapita = Math.round(monthly / staff);
+    const unit = currentLang === "ar" ? " درهم" : " MAD";
+    const fmt = (n) => n.toLocaleString("fr-FR") + unit;
+    document.getElementById("calcHotelCost").textContent = fmt(hotelTotal);
+    document.getElementById("calcCorpCost").textContent = fmt(corpTotal);
+    document.getElementById("calcPerCapita").textContent = fmt(perCapita);
+    document.getElementById("calcTotalSaved").textContent = "+" + fmt(saved);
+  }
+  ["calcProp", "calcStaff", "calcMonths"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("change", updateCorporateCalc);
+  });
+  updateCorporateCalc();
+
+  // Form submit -> Automated Qualification + UTM Attribution + Webhook + WhatsApp
   document.getElementById("qualifyForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const cfg = getRuntimeConfig();
+    const params = new URLSearchParams(window.location.search);
+    const utmSource = params.get("utm_source") || "direct";
+    const utmCampaign = params.get("utm_campaign") || "";
     const intent = document.getElementById("intent").value;
     const prop = document.getElementById("property").value;
     const company = document.getElementById("company").value.trim();
@@ -514,8 +630,9 @@
       "• *Téléphone :* " + phone,
       "• *Durée / Modalité :* " + duration,
       "• *Date d'entrée :* " + moveIn,
-      "• *Précisions :* " + notes
-    ].join("\n");
+      "• *Précisions :* " + notes,
+      utmSource !== "direct" ? ("• *Source :* " + utmSource + (utmCampaign ? " / " + utmCampaign : "")) : ""
+    ].filter(Boolean).join("\n");
 
     // Optional CRM Webhook dispatch
     if (cfg.WEBHOOK_URL) {
