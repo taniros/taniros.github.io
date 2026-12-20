@@ -1,0 +1,24 @@
+name: Cloud Health Monitor (Mac-Off 24/7)
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+jobs:
+  verify-live-portals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify Cloudflare Pages live endpoints (HTTP 200)
+        run: |
+          set -e
+          for url in \
+            "https://kech-residence.pages.dev/" \
+            "https://kech-residence.pages.dev/vente" \
+            "https://kech-residence.pages.dev/pro.pdf" \
+            "https://kech-residence.pages.dev/vente.pdf" \
+            "https://kech-residence.pages.dev/sitemap.xml"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "$url")
+            echo "$url -> HTTP $code"
+            test "$code" = "200"
+          done
