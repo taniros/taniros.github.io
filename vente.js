@@ -132,6 +132,20 @@
       faq3A: "Oui, les deux propriétés sont vendues 100% meublées et équipées, prêtes à être mises en location ou habitées dès la signature.",
       faq4Q: "Y a-t-il une marge de négociation pour l'achat des 2 biens ensemble ?",
       faq4A: "Oui, les prix (2,2M MAD et 2,3M MAD) sont négociables directement avec le propriétaire pour toute offre sérieuse ou acquisition groupée.",
+      badgeBuyer: "Acheteur Qualifié",
+      hintBuyer: "Les acquéreurs avec financement prêt bénéficient d'une priorité de négociation directe avec le propriétaire.",
+      optInvCoralia: "Appartement Coralia (2 200 000 MAD)",
+      optInvDuplex: "Duplex Palmeraie Gates (2 300 000 MAD)",
+      optStratCorp: "Location Corporate Longue Durée (12 mois/an)",
+      optStratHyb: "Location Saisonnière Premium (≈ 70% occupation)",
+      optPropDuplex: "Duplex Palmeraie Gates (135 m² · 2 300 000 MAD)",
+      optPropCoralia: "Appartement Coralia (96 m² · 2 200 000 MAD)",
+      optPropPack: "Pack 2 Biens (Coralia + Palmeraie Gates)",
+      optFinCash: "Achat Comptant (Fonds propres)",
+      optFinPre: "Crédit Bancaire (Pré-accord)",
+      optFinPend: "Crédit Bancaire (À monter)",
+      optGoalInv: "Investissement Locatif (Rendement)",
+      optGoalRes: "Résidence Principale / Secondaire",
       floatCall: "Appeler"
     },
     ar: {
@@ -234,6 +248,20 @@
       faq3A: "نعم، العقاران يباعان مفروشين ومجهزين بالكامل، جاهزين للسكن أو للكراء من اليوم الأول.",
       faq4Q: "هل هناك مرونة في التفاوض عند شراء العقارين معاً؟",
       faq4A: "نعم، الأسعار قابلة للتفاوض المباشر مع المالك لكل عرض جاد أو شراء مزدوج.",
+      badgeBuyer: "مشتري جاد ومؤهل",
+      hintBuyer: "يستفيد المشترون ذوو التمويل الجاهز من أولوية الزيارة والتفاوض المباشر مع المالك.",
+      optInvCoralia: "شقة كوراليا (2,200,000 درهم)",
+      optInvDuplex: "دوبلكس بالميراي غيتس (2,300,000 درهم)",
+      optStratCorp: "كراء الشركات طويل الأمد (12 شهراً/سنة)",
+      optStratHyb: "كراء موسمي راقٍ (~70% إشغال)",
+      optPropDuplex: "دوبلكس بالميراي غيتس (135 م² · 2,300,000 درهم)",
+      optPropCoralia: "شقة كوراليا (96 م² · 2,200,000 درهم)",
+      optPropPack: "العقاران معاً (كوراليا + بالميراي غيتس)",
+      optFinCash: "شراء نقدي (تمويل ذاتي)",
+      optFinPre: "قرض بنكي (موافقة مبدئية)",
+      optFinPend: "قرض بنكي (قيد الإعداد)",
+      optGoalInv: "استثمار عقاري (عائد كرائي)",
+      optGoalRes: "سكن رئيسي أو ثانوي",
       floatCall: "اتصل الآن"
     },
     en: {
@@ -336,6 +364,20 @@
       faq3A: "Yes, both properties are sold 100% furnished and equipped, ready for immediate rental income or personal use.",
       faq4Q: "Is there negotiation flexibility for acquiring both properties?",
       faq4A: "Yes, prices (2.2M MAD & 2.3M MAD) are negotiable directly with the owner for serious offers or dual-asset buyers.",
+      badgeBuyer: "Qualified Buyer",
+      hintBuyer: "Cash or pre-approved buyers receive priority direct negotiation with the owner.",
+      optInvCoralia: "Coralia Apartment (2,200,000 MAD)",
+      optInvDuplex: "Palmeraie Gates Duplex (2,300,000 MAD)",
+      optStratCorp: "Long-Term Corporate Lease (12 mo/yr)",
+      optStratHyb: "Premium Seasonal Rental (~70% occupancy)",
+      optPropDuplex: "Palmeraie Gates Duplex (135 m² · 2,300,000 MAD)",
+      optPropCoralia: "Coralia Apartment (96 m² · 2,200,000 MAD)",
+      optPropPack: "Investor Bundle (Both Assets)",
+      optFinCash: "Cash Purchase (Own Funds)",
+      optFinPre: "Bank Mortgage (Pre-approved)",
+      optFinPend: "Bank Mortgage (In progress)",
+      optGoalInv: "Rental Investment (Yield)",
+      optGoalRes: "Primary / Second Home",
       floatCall: "Call Now"
     }
   };
@@ -383,6 +425,7 @@
     currentLang = lang;
     const dict = I18N[lang];
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.body.dir = lang === "ar" ? "rtl" : "ltr";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
@@ -394,6 +437,8 @@
     const isAr = lang === "ar";
     document.getElementById("coraliaPriceMain").textContent = isAr ? "2,200,000 درهم" : "2 200 000 MAD";
     document.getElementById("duplexPriceMain").textContent = isAr ? "2,300,000 درهم" : "2 300 000 MAD";
+    document.getElementById("coraliaPriceAlt").textContent = isAr ? "≈ 205,000 € · قابل للتفاوض" : (lang === "en" ? "≈ €205,000 · Negotiable" : "≈ 205 000 € · Prix négociable");
+    document.getElementById("duplexPriceAlt").textContent = isAr ? "≈ 215,000 € · قابل للتفاوض" : (lang === "en" ? "≈ €215,000 · Negotiable" : "≈ 215 000 € · Prix négociable");
     document.getElementById("summaryPriceCoralia").textContent = isAr ? "2,200,000 درهم" : "2 200 000 MAD";
     document.getElementById("summaryPriceDuplex").textContent = isAr ? "2,300,000 درهم" : "2 300 000 MAD";
     if (document.getElementById("invProp")) {

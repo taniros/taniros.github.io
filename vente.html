@@ -134,7 +134,7 @@
                 </div>
                 <div class="price-box">
                   <span class="price-main" id="coraliaPriceMain">2 200 000 MAD</span>
-                  <span class="price-alt" data-i18n="negotiable">Prix négociable · Meublé inclus</span>
+                  <span class="price-alt" id="coraliaPriceAlt">≈ 205 000 € · Prix négociable</span>
                 </div>
               </div>
 
@@ -190,7 +190,7 @@
                 </div>
                 <div class="price-box">
                   <span class="price-main" id="duplexPriceMain">2 300 000 MAD</span>
-                  <span class="price-alt" data-i18n="negotiable">Prix négociable · Meublé inclus</span>
+                  <span class="price-alt" id="duplexPriceAlt">≈ 215 000 € · Prix négociable</span>
                 </div>
               </div>
 
@@ -272,15 +272,15 @@
             <div class="field">
               <label for="invProp" data-i18n="calcLblProp">Actif sélectionné</label>
               <select id="invProp">
-                <option value="coralia">Appartement Coralia (2 200 000 MAD)</option>
-                <option value="duplex">Duplex Palmeraie Gates (2 300 000 MAD)</option>
+                <option value="coralia" data-i18n="optInvCoralia">Appartement Coralia (2 200 000 MAD)</option>
+                <option value="duplex" data-i18n="optInvDuplex">Duplex Palmeraie Gates (2 300 000 MAD)</option>
               </select>
             </div>
             <div class="field">
               <label for="invStrategy" data-i18n="calcLblStrat">Stratégie d'exploitation</label>
               <select id="invStrategy">
-                <option value="corp">Location Corporate Longue Durée (12 mois/an)</option>
-                <option value="hybrid">Location Saisonnière Premium (≈ 70% occupation)</option>
+                <option value="corp" data-i18n="optStratCorp">Location Corporate Longue Durée (12 mois/an)</option>
+                <option value="hybrid" data-i18n="optStratHyb">Location Saisonnière Premium (≈ 70% occupation)</option>
               </select>
             </div>
           </div>
@@ -377,8 +377,8 @@
               </p>
             </div>
             <div class="score-preview">
-              <span class="score-badge" id="liveScoreBadge">Acheteur Qualifié</span>
-              <p id="liveScoreHint" style="font-size:0.84rem; color:#e4e4e7;">
+              <span class="score-badge" id="liveScoreBadge" data-i18n="badgeBuyer">Acheteur Qualifié</span>
+              <p id="liveScoreHint" data-i18n="hintBuyer" style="font-size:0.84rem; color:#e4e4e7;">
                 Les acquéreurs avec financement prêt bénéficient d'une priorité de négociation directe avec le propriétaire.
               </p>
               <div style="margin-top:12px; padding-top:10px; border-top:1px solid rgba(255,255,255,0.14); font-size:0.82rem; color:#fdba74;">
@@ -392,17 +392,17 @@
               <div class="field">
                 <label for="property" data-i18n="lblProperty">Bien souhaité</label>
                 <select id="property" required>
-                  <option value="Duplex Palmeraie Gates (135 m² - 2 300 000 MAD)">Duplex Palmeraie Gates (135 m² · 2 300 000 MAD)</option>
-                  <option value="Appartement Coralia (96 m² - 2 200 000 MAD)">Appartement Coralia (96 m² · 2 200 000 MAD)</option>
-                  <option value="Pack 2 Biens (Coralia + Palmeraie Gates)">Pack 2 Biens (Coralia + Palmeraie Gates)</option>
+                  <option value="Duplex Palmeraie Gates (135 m² - 2 300 000 MAD)" data-i18n="optPropDuplex">Duplex Palmeraie Gates (135 m² · 2 300 000 MAD)</option>
+                  <option value="Appartement Coralia (96 m² - 2 200 000 MAD)" data-i18n="optPropCoralia">Appartement Coralia (96 m² · 2 200 000 MAD)</option>
+                  <option value="Pack 2 Biens (Coralia + Palmeraie Gates)" data-i18n="optPropPack">Pack 2 Biens (Coralia + Palmeraie Gates)</option>
                 </select>
               </div>
               <div class="field">
                 <label for="financing" data-i18n="lblFinancing">Mode de financement</label>
                 <select id="financing" required>
-                  <option value="Achat Comptant (Fonds propres)">Achat Comptant (Fonds propres)</option>
-                  <option value="Crédit Bancaire déjà accordé">Crédit Bancaire (Pré-accord)</option>
-                  <option value="Crédit Bancaire en cours">Crédit Bancaire (À monter)</option>
+                  <option value="Achat Comptant (Fonds propres)" data-i18n="optFinCash">Achat Comptant (Fonds propres)</option>
+                  <option value="Crédit Bancaire déjà accordé" data-i18n="optFinPre">Crédit Bancaire (Pré-accord)</option>
+                  <option value="Crédit Bancaire en cours" data-i18n="optFinPend">Crédit Bancaire (À monter)</option>
                 </select>
               </div>
             </div>
@@ -422,8 +422,8 @@
               <div class="field">
                 <label for="goal" data-i18n="lblGoal">Objectif d'achat</label>
                 <select id="goal">
-                  <option value="Investissement Locatif (Rendement)">Investissement Locatif (Rendement)</option>
-                  <option value="Résidence Principale / Secondaire">Résidence Principale / Secondaire</option>
+                  <option value="Investissement Locatif (Rendement)" data-i18n="optGoalInv">Investissement Locatif (Rendement)</option>
+                  <option value="Résidence Principale / Secondaire" data-i18n="optGoalRes">Résidence Principale / Secondaire</option>
                 </select>
               </div>
               <div class="field">

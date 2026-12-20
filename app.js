@@ -143,6 +143,21 @@
       faq3A: "Oui. Les deux logements sont clé en main et nous pouvons installer ou configurer un coin bureau ergonomique et la fibre optique avant l'entrée de votre cadre.",
       faq4Q: "Quel est le délai pour visiter et emménager ?",
       faq4A: "Les deux biens sont disponibles immédiatement. Une visite physique ou vidéo en direct peut être organisée sous 24 heures via WhatsApp ou appel direct.",
+      optCalcCoralia: "Appartement Coralia (12 000 MAD / mois)",
+      optCalcDuplex: "Duplex Palmeraie Gates (≈ 13 000 MAD / mois)",
+      optStaff1: "1 Cadre / Directeur",
+      optStaff2: "2 Cadres / Ingénieurs",
+      optM6: "6 mois",
+      optM12: "12 mois",
+      optM24: "24 mois",
+      optRentCorp: "Location Société (Logement de fonction)",
+      optRentExec: "Location Longue Durée (Cadre / Expatrié)",
+      optPropDuplex: "Duplex Palmeraie Gates (135 m² - 1 300 $/m)",
+      optPropCoralia: "Appartement Coralia (96 m² - 12 000 MAD/m)",
+      optPropPack: "Pack 2 Biens (Nord + Sud Marrakech)",
+      optDur24: "12–24 mois · Paiement Trimestriel / Semestriel",
+      optDur12: "12 mois · Paiement Mensuel (Virement)",
+      optDur6: "6 à 12 mois",
       floatCall: "Appeler"
     },
     ar: {
@@ -256,6 +271,21 @@
       faq3A: "نعم، العقاران جاهزان للمفتاح ويمكننا تركيب ركن مكتب مريح والألياف البصرية قبل وصول موظفيكم.",
       faq4Q: "كم يستغرق حجز الزيارة والتسليم؟",
       faq4A: "العقاران متاحان فوراً، ويمكن تنظيم زيارة ميدانية أو عبر الفيديو خلال 24 ساعة عبر واتساب أو الهاتف.",
+      optCalcCoralia: "شقة كوراليا (12,000 درهم / شهر)",
+      optCalcDuplex: "دوبلكس بالميراي غيتس (≈ 13,000 درهم / شهر)",
+      optStaff1: "إطار واحد / مدير",
+      optStaff2: "إطاران / مهندسان",
+      optM6: "6 أشهر",
+      optM12: "12 شهراً",
+      optM24: "24 شهراً",
+      optRentCorp: "كراء شركة (سكن وظيفي)",
+      optRentExec: "كراء طويل الأمد (إطار / مقيم أجنبي)",
+      optPropDuplex: "دوبلكس بالميراي غيتس (135 م² - 1,300 $/شهر)",
+      optPropCoralia: "شقة كوراليا (96 م² - 12,000 درهم/شهر)",
+      optPropPack: "العقاران معاً (شمال وجنوب مراكش)",
+      optDur24: "12–24 شهراً · أداء كل 3 أو 6 أشهر",
+      optDur12: "12 شهراً · أداء شهري (تحويل بنكي)",
+      optDur6: "6 إلى 12 شهراً",
       floatCall: "اتصل الآن"
     },
     en: {
@@ -369,6 +399,21 @@
       faq3A: "Yes. Both residences are turnkey and we can arrange a work desk and fiber optic internet prior to arrival.",
       faq4Q: "How quickly can we schedule a viewing and move in?",
       faq4A: "Both properties are available immediately. An in-person or live video tour can be arranged within 24 hours.",
+      optCalcCoralia: "Coralia Apartment (12,000 MAD / mo)",
+      optCalcDuplex: "Palmeraie Gates Duplex (≈ 13,000 MAD / mo)",
+      optStaff1: "1 Executive / Director",
+      optStaff2: "2 Executives / Engineers",
+      optM6: "6 months",
+      optM12: "12 months",
+      optM24: "24 months",
+      optRentCorp: "Company Lease (Corporate Housing)",
+      optRentExec: "Long-Term Lease (Executive / Expat)",
+      optPropDuplex: "Palmeraie Gates Duplex (135 m² - $1,300/mo)",
+      optPropCoralia: "Coralia Apartment (96 m² - 12,000 MAD/mo)",
+      optPropPack: "2-Property Bundle (North & South Marrakech)",
+      optDur24: "12–24 months · Quarterly / Semi-Annual",
+      optDur12: "12 months · Monthly Bank Transfer",
+      optDur6: "6 to 12 months",
       floatCall: "Call Now"
     }
   };
@@ -452,6 +497,7 @@
     currentLang = lang;
     const dict = I18N[lang];
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.body.dir = lang === "ar" ? "rtl" : "ltr";
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {

@@ -276,24 +276,24 @@
             <div class="field">
               <label for="calcProp" data-i18n="calcLblProp">Résidence choisie</label>
               <select id="calcProp">
-                <option value="12000">Appartement Coralia (12 000 MAD / mois)</option>
-                <option value="13000">Duplex Palmeraie Gates (≈ 13 000 MAD / mois)</option>
+                <option value="12000" data-i18n="optCalcCoralia">Appartement Coralia (12 000 MAD / mois)</option>
+                <option value="13000" data-i18n="optCalcDuplex">Duplex Palmeraie Gates (≈ 13 000 MAD / mois)</option>
               </select>
             </div>
             <div class="form-row">
               <div class="field">
                 <label for="calcStaff" data-i18n="calcLblStaff">Nombre de cadres (2 ch. dispo)</label>
                 <select id="calcStaff">
-                  <option value="1">1 Cadre / Directeur</option>
-                  <option value="2" selected>2 Cadres / Ingénieurs</option>
+                  <option value="1" data-i18n="optStaff1">1 Cadre / Directeur</option>
+                  <option value="2" selected data-i18n="optStaff2">2 Cadres / Ingénieurs</option>
                 </select>
               </div>
               <div class="field">
                 <label for="calcMonths" data-i18n="calcLblMonths">Durée de la mission</label>
                 <select id="calcMonths">
-                  <option value="6">6 mois</option>
-                  <option value="12" selected>12 mois</option>
-                  <option value="24">24 mois</option>
+                  <option value="6" data-i18n="optM6">6 mois</option>
+                  <option value="12" selected data-i18n="optM12">12 mois</option>
+                  <option value="24" data-i18n="optM24">24 mois</option>
                 </select>
               </div>
             </div>
@@ -453,9 +453,9 @@
               <div class="field">
                 <label for="property" data-i18n="lblProperty">Bien concerné</label>
                 <select id="property" required>
-                  <option value="Duplex Palmeraie Gates (135 m² - Bd Amerchich)">Duplex Palmeraie Gates (135 m² - 1 300 $/m)</option>
-                  <option value="Appartement Coralia (96 m² - Bd Mohammed VI)">Appartement Coralia (96 m² - 12 000 MAD/m)</option>
-                  <option value="Pack 2 Biens (Coralia + Palmeraie Gates)">Pack 2 Biens (Nord + Sud Marrakech)</option>
+                  <option value="Duplex Palmeraie Gates (135 m² - Bd Amerchich)" data-i18n="optPropDuplex">Duplex Palmeraie Gates (135 m² - 1 300 $/m)</option>
+                  <option value="Appartement Coralia (96 m² - Bd Mohammed VI)" data-i18n="optPropCoralia">Appartement Coralia (96 m² - 12 000 MAD/m)</option>
+                  <option value="Pack 2 Biens (Coralia + Palmeraie Gates)" data-i18n="optPropPack">Pack 2 Biens (Nord + Sud Marrakech)</option>
                 </select>
               </div>
             </div>
@@ -475,9 +475,9 @@
               <div class="field">
                 <label for="duration" id="lblDuration" data-i18n="lblDuration">Durée &amp; Rythme de paiement</label>
                 <select id="duration" required>
-                  <option value="12 à 24 mois · Paiement Trimestriel / Semestriel">12–24 mois · Paiement Trimestriel / Semestriel</option>
-                  <option value="12 mois · Paiement Mensuel (Virement)">12 mois · Paiement Mensuel (Virement)</option>
-                  <option value="6 à 12 mois">6 à 12 mois</option>
+                  <option value="12 à 24 mois · Paiement Trimestriel / Semestriel" data-i18n="optDur24">12–24 mois · Paiement Trimestriel / Semestriel</option>
+                  <option value="12 mois · Paiement Mensuel (Virement)" data-i18n="optDur12">12 mois · Paiement Mensuel (Virement)</option>
+                  <option value="6 à 12 mois" data-i18n="optDur6">6 à 12 mois</option>
                 </select>
               </div>
               <div class="field">
