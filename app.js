@@ -18,13 +18,14 @@
     duplex: [
       "assets/duplex/living-mezzanine.jpg",
       "assets/duplex/pool-residence.jpg",
-      "assets/duplex/pool-evening.jpg",
       "assets/duplex/terrace-garden.jpg",
+      "assets/duplex/bedroom-suite-2.jpg",
+      "assets/duplex/bedroom-3beds.jpg",
+      "assets/duplex/bedroom-pool-view.jpg",
+      "assets/duplex/kitchen-wide.jpg",
       "assets/duplex/living-modern.jpg",
       "assets/duplex/salon-marocain.jpg",
-      "assets/duplex/kitchen-wide.jpg",
-      "assets/duplex/bedroom-suite-2.jpg",
-      "assets/duplex/bedroom-pool-view.jpg"
+      "assets/duplex/pool-evening.jpg"
     ]
   };
 
