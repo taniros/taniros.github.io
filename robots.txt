@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kech-residence.pages.dev/sitemap.xml
