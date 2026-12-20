@@ -16,8 +16,8 @@
       "assets/coralia/hallway.jpg"
     ],
     duplex: [
-      "assets/duplex/living-mezzanine.jpg",
       "assets/duplex/pool-residence.jpg",
+      "assets/duplex/living-mezzanine.jpg",
       "assets/duplex/terrace-garden.jpg",
       "assets/duplex/bedroom-suite-2.jpg",
       "assets/duplex/bedroom-3beds.jpg",
