@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marrakech Executive Residences — Corporate Housing &amp; Investissement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">ME</span>
+        <span class="brand-text">
+          <strong>Marrakech Executive</strong>
+          <span data-i18n="brandSub">Résidences Corporate &amp; Acquisition</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="ar">العربية</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="tel:+212666678168" class="btn btn-outline" dir="ltr" data-i18n="btnCall">Appeler : +212 666 67 81 68</a>
+        <a href="Plaquette_Corporate_Marrakech.pdf" target="_blank" class="btn btn-outline" data-i18n="btnPdf">Télécharger PDF</a>
+        <a href="#qualification" class="btn btn-primary" data-i18n="btnCtaTop">Demander un dossier</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="eyebrow">Portefeuille B2B · Marrakech Nord &amp; Sud</span>
+          <h1 data-i18n="heroTitle">Logements Clé en Main pour Entreprises &amp; Cadres en Mission</h1>
+          <p class="hero-sub" data-i18n="heroSub">
+            Deux résidences sécurisées sur les axes stratégiques de Marrakech (Boulevard Mohammed VI &amp; Palmeraie Gates). Bail société longue durée, facturation conforme et disponibilité immédiate.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#biens" class="btn btn-dark" data-i18n="heroBtnExplore">Découvrir les 2 biens</a>
+            <a href="#qualification" class="btn btn-primary" data-i18n="heroBtnQualify">Réserver / Demande Corporate</a>
+          </div>
+          <div class="kpi-strip">
+            <div class="kpi-card">
+              <strong>Nord &amp; Sud</strong>
+              <span data-i18n="kpi1">Couverture Marrakech</span>
+            </div>
+            <div class="kpi-card">
+              <strong data-i18n="kpi2Val">Bail Société</strong>
+              <span data-i18n="kpi2">Quittance &amp; Facture</span>
+            </div>
+            <div class="kpi-card">
+              <strong>100%</strong>
+              <span data-i18n="kpi3">Meublé &amp; Équipé</span>
+            </div>
+            <div class="kpi-card">
+              <strong data-i18n="kpi4Val">Immédiat</strong>
+              <span data-i18n="kpi4">Prêt à emménager</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card">
+          <h3 data-i18n="summaryTitle">Aperçu Rapide du Portefeuille</h3>
+          <div class="summary-item">
+            <div>
+              <strong>Appartement Coralia · 96 m²</strong>
+              <div class="loc" data-i18n="coraliaZoneShort">Bd Mohammed VI · Garage + Piscine</div>
+            </div>
+            <span class="price" id="summaryPriceCoralia">12 000 MAD/m</span>
+          </div>
+          <div class="summary-item">
+            <div>
+              <strong>Duplex Palmeraie Gates · 130 m²</strong>
+              <div class="loc" data-i18n="duplexZoneShort">Bd Amerchich · Garage Sous-Sol + Terrasse + Piscine</div>
+            </div>
+            <span class="price" id="summaryPriceDuplex">1 300 $/m</span>
+          </div>
+          <div class="summary-item">
+            <div>
+              <strong data-i18n="saleLineLabel">Conditions Corporate</strong>
+              <div class="loc" data-i18n="saleLineSub">Bail société 12+ mois · Quittance / Facture</div>
+            </div>
+            <span class="price" data-i18n="kpi4Val">Immédiat</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Properties -->
+    <section id="biens" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="secPropsTitle">Nos Résidences Corporate Disponibles</h2>
+            <p data-i18n="secPropsSub">Deux emplacements complémentaires (Sud &amp; Nord Marrakech) pour loger vos cadres durablement.</p>
+          </div>
+        </div>
+
+        <div class="properties-grid">
+          <!-- Card 1: Coralia -->
+          <article class="prop-card" data-prop="coralia">
+            <div class="prop-gallery">
+              <img id="coraliaMainImg" src="assets/coralia/pool-residence.jpg" alt="Appartement Coralia Marrakech" />
+              <span class="gallery-badge" data-i18n="coraliaBadge">Sud Marrakech · Bd Mohammed VI</span>
+              <div class="gallery-nav">
+                <button type="button" class="prev-btn" data-prop="coralia" aria-label="Previous">&#8249;</button>
+                <span class="gallery-counter" id="coraliaCounter">1 / 16</span>
+                <button type="button" class="next-btn" data-prop="coralia" aria-label="Next">&#8250;</button>
+              </div>
+            </div>
+            <div class="thumbs-row" id="coraliaThumbs"></div>
+
+            <div class="prop-body">
+              <div class="prop-top">
+                <div>
+                  <div class="prop-zone" data-i18n="coraliaZone">Boulevard Mohammed VI · Résidence Coralia</div>
+                  <h3 data-i18n="coraliaTitle">Appartement Standing &amp; Grande Terrasse</h3>
+                </div>
+                <div class="price-box">
+                  <span class="price-main" id="coraliaPriceMain">12 000 MAD</span>
+                  <span class="price-alt" id="coraliaPriceAlt" data-i18n="perMonth">par mois · syndic inclus</span>
+                </div>
+              </div>
+
+              <div class="specs-grid">
+                <div class="spec-pill">96 m²</div>
+                <div class="spec-pill" data-i18n="coraliaRooms">2 Chambres</div>
+                <div class="spec-pill" data-i18n="coraliaBaths">2 Salles de bains</div>
+                <div class="spec-pill" data-i18n="coraliaTerrace">Grande Terrasse</div>
+                <div class="spec-pill" data-i18n="coraliaGarage">Garage Privé</div>
+                <div class="spec-pill" data-i18n="poolLabel">Piscine &amp; Jardin</div>
+              </div>
+
+              <p class="prop-desc" data-i18n="coraliaDesc">
+                Appartement lumineux au 3ème étage avec double salon climatisé, cuisine moderne équipée et grande terrasse. Idéal pour cadres en mission près de l'Agdal, l'Ourika, les hôtels ou l'aéroport.
+              </p>
+
+              <ul class="highlights">
+                <li data-i18n="coraliaH1">Résidence fermée, sécurisée 24/7 avec piscine collective</li>
+                <li data-i18n="coraliaH2">Chambres avec parquet, TVs et climatisation réversible</li>
+                <li data-i18n="coraliaH3">Aménagement bureau / 2ème chambre adaptable sur demande</li>
+              </ul>
+
+              <div class="prop-footer">
+                <a href="https://www.google.com/maps?q=31.5830433,-7.9909783" target="_blank" class="btn btn-outline" data-i18n="btnMaps">Localisation Maps</a>
+                <button type="button" class="btn btn-primary select-prop-btn" data-select="coralia" data-i18n="btnSelect">Demander ce bien</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Duplex Palmeraie Gates -->
+          <article class="prop-card" data-prop="duplex">
+            <div class="prop-gallery">
+              <img id="duplexMainImg" src="assets/duplex/living-mezzanine.jpg" alt="Duplex Palmeraie Gates Marrakech" />
+              <span class="gallery-badge" data-i18n="duplexBadge">Nord Marrakech · Palmeraie Gates</span>
+              <div class="gallery-nav">
+                <button type="button" class="prev-btn" data-prop="duplex" aria-label="Previous">&#8249;</button>
+                <span class="gallery-counter" id="duplexCounter">1 / 13</span>
+                <button type="button" class="next-btn" data-prop="duplex" aria-label="Next">&#8250;</button>
+              </div>
+            </div>
+            <div class="thumbs-row" id="duplexThumbs"></div>
+
+            <div class="prop-body">
+              <div class="prop-top">
+                <div>
+                  <div class="prop-zone" data-i18n="duplexZone">Boulevard Amerchich · Palmeraie Gates</div>
+                  <h3 data-i18n="duplexTitle">Duplex Exécutif Double Hauteur</h3>
+                </div>
+                <div class="price-box">
+                  <span class="price-main" id="duplexPriceMain">1 300 $ / mois</span>
+                  <span class="price-alt" id="duplexPriceAlt">≈ 13 000 MAD/mois</span>
+                </div>
+              </div>
+
+              <div class="specs-grid">
+                <div class="spec-pill">130 m²</div>
+                <div class="spec-pill" data-i18n="duplexRooms">2 Chambres (Étage)</div>
+                <div class="spec-pill" data-i18n="duplexBaths">1 SDB + 1 WC</div>
+                <div class="spec-pill" data-i18n="duplexLiving">Double Salon + Terrasse</div>
+                <div class="spec-pill" data-i18n="duplexParking">Garage Sous-Sol</div>
+                <div class="spec-pill" data-i18n="poolLabel">Piscine &amp; Jardin</div>
+              </div>
+
+              <p class="prop-desc" data-i18n="duplexDesc">
+                Duplex haut standing avec terrasse à 5–10 min de Guéliz et proche de la zone industrielle Sidi Ghanem &amp; route de Casablanca. Cuisine suréquipée (lave-vaisselle, lave-linge, hotte, four), double salon et suite parentale.
+              </p>
+
+              <ul class="highlights">
+                <li data-i18n="duplexH1">Garage souterrain sécurisé, terrasse &amp; piscine dans résidence fermée</li>
+                <li data-i18n="duplexH2">Séparation parfaite espace réception (RDC) / chambres (étage)</li>
+                <li data-i18n="duplexH3">Idéal Directeur de site, Médecin ou Expatrié longue durée</li>
+              </ul>
+
+              <div class="prop-footer">
+                <a href="https://www.google.com/maps?q=31.6622585,-7.9875473" target="_blank" class="btn btn-outline" data-i18n="btnMaps">Localisation Maps</a>
+                <button type="button" class="btn btn-dark open-video-btn" data-i18n="btnVideo">Visite Vidéo (2)</button>
+                <button type="button" class="btn btn-primary select-prop-btn" data-select="duplex" data-i18n="btnSelect">Demander ce bien</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corporate Guarantees -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="guarTitle">Pourquoi les Entreprises Choisissent ce Portefeuille</h2>
+            <p data-i18n="guarSub">Un processus pensé pour les DRH, DAF et décideurs pressés.</p>
+          </div>
+        </div>
+        <div class="guarantees-grid">
+          <div class="guarantee-card">
+            <div class="guarantee-icon">01</div>
+            <h4 data-i18n="g1Title">Bail Société &amp; Conformité</h4>
+            <p data-i18n="g1Desc">Contrat au nom de l'entreprise avec mention de l'occupant, état des lieux illustré et quittance/facturation.</p>
+          </div>
+          <div class="guarantee-card">
+            <div class="guarantee-icon">02</div>
+            <h4 data-i18n="g2Title">Axe Nord &amp; Sud Couvert</h4>
+            <p data-i18n="g2Desc">Choisissez selon votre chantier ou bureau : Bd Mohammed VI (Sud) ou Palmeraie Gates / Guéliz (Nord).</p>
+          </div>
+          <div class="guarantee-card">
+            <div class="guarantee-icon">03</div>
+            <h4 data-i18n="g3Title">Zéro Travaux · Clé en Main</h4>
+            <p data-i18n="g3Desc">Entièrement meublés, climatisés et équipés. Possibilité d'ajouter coin bureau &amp; fibre optique avant l'entrée.</p>
+          </div>
+          <div class="guarantee-card">
+            <div class="guarantee-icon">04</div>
+            <h4 data-i18n="g4Title">Stabilité &amp; Visite 24h</h4>
+            <p data-i18n="g4Desc">Engagement longue durée garanti (12 à 24 mois+) avec paiement trimestriel ou semestriel simplifié.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exact Locations -->
+    <section id="localisation" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="locTitle">Localisation Exacte sur Marrakech</h2>
+            <p data-i18n="locSub">Axe Sud (Bd Mohammed VI / Agdal) et Axe Nord (Palmeraie Gates / Bd Amerchich).</p>
+          </div>
+        </div>
+        <div class="maps-grid">
+          <div class="map-card">
+            <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=31.5830433,-7.9909783&amp;z=16&amp;output=embed" title="Carte Appartement Coralia"></iframe>
+            <div class="map-card-body">
+              <div>
+                <strong>Appartement Coralia Les Orangers · 96 m²</strong>
+                <div style="font-size:0.82rem; color:var(--ink-muted);" data-i18n="coraliaZone">Agdal / Bd Mohammed VI · Résidence Coralia Les Orangers</div>
+              </div>
+              <a href="https://www.google.com/maps?q=31.5830433,-7.9909783" target="_blank" class="btn btn-outline" data-i18n="btnOpenMaps">Ouvrir Google Maps</a>
+            </div>
+          </div>
+          <div class="map-card">
+            <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=31.6622585,-7.9875473&amp;z=16&amp;output=embed" title="Carte Duplex Palmeraie Gates"></iframe>
+            <div class="map-card-body">
+              <div>
+                <strong>Duplex Palmeraie Gates · 130 m²</strong>
+                <div style="font-size:0.82rem; color:var(--ink-muted);" data-i18n="duplexZone">Boulevard Amerchich · Palmeraie Gates</div>
+              </div>
+              <a href="https://www.google.com/maps?q=31.6622585,-7.9875473" target="_blank" class="btn btn-outline" data-i18n="btnOpenMaps">Ouvrir Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qualification Funnel -->
+    <section id="qualification" class="section">
+      <div class="container">
+        <div class="funnel-wrap">
+          <div class="funnel-sidebar">
+            <div>
+              <span class="eyebrow" style="background:rgba(255,255,255,0.12); color:#fdba74; border-color:rgba(255,255,255,0.2);" data-i18n="funnelBadge">Qualification Express · Réponse Rapide</span>
+              <h2 data-i18n="funnelTitle">Réserver une Visite ou Recevoir le Dossier</h2>
+              <p data-i18n="funnelSub">
+                Remplissez ces champs en 30 secondes. Notre système génère automatiquement votre fiche structurée et ouvre votre échange prioritaire sur WhatsApp.
+              </p>
+            </div>
+            <div class="score-preview">
+              <span class="score-badge" id="liveScoreBadge">Dossier Prioritaire B2B</span>
+              <p id="liveScoreHint" style="font-size:0.84rem; color:#e4e4e7;">
+                Les contrats sociétés (12+ mois / paiement trimestriel) bénéficient d'une visite prioritaire sous 24h.
+              </p>
+              <div style="margin-top:12px; padding-top:10px; border-top:1px solid rgba(255,255,255,0.14); font-size:0.82rem; color:#fdba74;">
+                <span data-i18n="directLines">Ligne directe :</span> <a href="tel:+212666678168" style="color:#fff; font-weight:700;" dir="ltr">+212 666 67 81 68</a> · WhatsApp : <a href="https://wa.me/212699955575" style="color:#fff; font-weight:700;" dir="ltr">+212 699 95 55 75</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="funnel-form" id="qualifyForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="intent" data-i18n="lblIntent">Objet de la demande</label>
+                <select id="intent" required>
+                  <option value="Location Société (Logement de fonction)" data-i18n="optRentCorp">Location Société (Logement de fonction)</option>
+                  <option value="Location Longue Durée (Cadre / Expatrié)" data-i18n="optRentExec">Location Longue Durée (Cadre / Expatrié)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="property" data-i18n="lblProperty">Bien concerné</label>
+                <select id="property" required>
+                  <option value="Duplex Palmeraie Gates (130 m² - Bd Amerchich)">Duplex Palmeraie Gates (130 m² - 1 300 $/m)</option>
+                  <option value="Appartement Coralia (96 m² - Bd Mohammed VI)">Appartement Coralia (96 m² - 12 000 MAD/m)</option>
+                  <option value="Pack 2 Biens (Coralia + Palmeraie Gates)">Pack 2 Biens (Nord + Sud Marrakech)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="company" data-i18n="lblCompany">Nom complet &amp; Société / Fonction</label>
+                <input id="company" type="text" required placeholder="Ex: Ahmed Benali — DRH / Société Atlas BTP" />
+              </div>
+              <div class="field">
+                <label for="phone" data-i18n="lblPhone">Téléphone / WhatsApp</label>
+                <input id="phone" type="tel" required placeholder="+212 6 XX XX XX XX" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="duration" id="lblDuration" data-i18n="lblDuration">Durée &amp; Rythme de paiement</label>
+                <select id="duration" required>
+                  <option value="12 à 24 mois · Paiement Trimestriel / Semestriel">12–24 mois · Paiement Trimestriel / Semestriel</option>
+                  <option value="12 mois · Paiement Mensuel (Virement)">12 mois · Paiement Mensuel (Virement)</option>
+                  <option value="6 à 12 mois">6 à 12 mois</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="moveIn" data-i18n="lblMoveIn">Date d'entrée souhaitée</label>
+                <input id="moveIn" type="date" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="notes" data-i18n="lblNotes">Besoins spécifiques (bureau, fibre, négociation, facture...)</label>
+              <textarea id="notes" rows="2" placeholder="Ex: Besoin de 2 postes bureau + fibre optique installée..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width:100%; padding:14px;" data-i18n="btnSubmit">
+              Générer &amp; Envoyer sur WhatsApp
+            </button>
+
+            <div class="result-panel" id="resultPanel">
+              <strong data-i18n="resReady">Votre fiche qualifiée est prête :</strong>
+              <pre id="generatedText"></pre>
+              <div class="result-actions">
+                <a id="waDirectLink" href="#" target="_blank" class="btn btn-whatsapp" data-i18n="btnOpenWa">Ouvrir WhatsApp maintenant</a>
+                <button type="button" id="copySummaryBtn" class="btn btn-outline" data-i18n="btnCopy">Copier le message</button>
+              </div>
+              <p id="setupNotice" style="display:none; margin-top:10px; font-size:0.8rem; color:#9a3412;">
+                Note propriétaire : configurez votre vrai numéro WhatsApp via <a href="?setup=1" style="font-weight:700; color:#9a3412;">ce lien de réglage rapide</a> ou dans <code>config.js</code>.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Marrakech Executive Residences · Appel : +212 666 67 81 68 · WhatsApp : +212 699 95 55 75 · lexode@gmail.com</span>
+      <div style="display:flex; gap:14px; align-items:center;">
+        <a href="Plaquette_Corporate_Marrakech.pdf" target="_blank" style="color:var(--ink); font-weight:600;">Plaquette PDF</a>
+        <a href="#" id="openSetupLink" style="color:var(--ink-muted);">Configuration Automation</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal">
+    <div class="lightbox-content">
+      <button type="button" class="modal-close" id="closeLightbox">&times;</button>
+      <img id="lightboxImg" src="" alt="Aperçu grand format" />
+    </div>
+  </div>
+
+  <!-- Video Walkthrough Modal -->
+  <div class="modal-backdrop" id="videoModal">
+    <div class="video-modal-box">
+      <button type="button" class="modal-close" id="closeVideo">&times;</button>
+      <div class="video-tabs">
+        <button type="button" class="video-tab-btn active" data-video="assets/duplex/tour-duplex.mp4" data-i18n="vidDuplex">Visite Intérieure Duplex (50s)</button>
+        <button type="button" class="video-tab-btn" data-video="assets/duplex/tour-piscine.mp4" data-i18n="vidPool">Piscine &amp; Résidence (13s)</button>
+      </div>
+      <video id="duplexVideoPlayer" controls playsinline preload="metadata" src="assets/duplex/tour-duplex.mp4"></video>
+    </div>
+  </div>
+
+  <!-- Owner Setup Modal (?setup=1) -->
+  <div class="modal-backdrop" id="setupModal">
+    <div class="setup-box">
+      <button type="button" class="modal-close" id="closeSetup">&times;</button>
+      <h3>Configuration Rapide (Automation)</h3>
+      <p>Renseignez votre numéro WhatsApp et (optionnel) un Webhook Make.com / n8n / Google Sheets. Sauvegardé localement ou dans <code>config.js</code>.</p>
+      <div class="field" style="margin-bottom:12px;">
+        <label for="cfgWa">Numéro WhatsApp (sans +, ex: 212661234567)</label>
+        <input id="cfgWa" type="text" placeholder="2126XXXXXXXX" />
+      </div>
+      <div class="field" style="margin-bottom:16px;">
+        <label for="cfgWebhook">Webhook CRM URL (optionnel)</label>
+        <input id="cfgWebhook" type="url" placeholder="https://hook.eu1.make.com/..." />
+      </div>
+      <button type="button" id="saveCfgBtn" class="btn btn-primary" style="width:100%;">Enregistrer la configuration</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
