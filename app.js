@@ -25,7 +25,9 @@
       "assets/duplex/kitchen-wide.jpg",
       "assets/duplex/living-modern.jpg",
       "assets/duplex/salon-marocain.jpg",
-      "assets/duplex/pool-evening.jpg"
+      "assets/duplex/bathroom-shower.jpg",
+      "assets/duplex/pool-evening.jpg",
+      "assets/duplex/garage-underground.jpg"
     ]
   };
 
