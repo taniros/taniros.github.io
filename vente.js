@@ -529,11 +529,24 @@
     if (cfg.WEBHOOK_URL) {
       fetch(cfg.WEBHOOK_URL, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify({
+          page: "vente",
           type: "SALE_LEAD",
           timestamp: new Date().toISOString(),
-          priority, prop, fin, buyer, phone, goal, offer, notes
+          priority,
+          property: prop,
+          prop,
+          fin,
+          buyer,
+          phone,
+          goal,
+          offer,
+          notes,
+          utm_source: utmSource,
+          utm_campaign: utmCampaign,
+          summary: message
         })
       }).catch(() => {});
     }

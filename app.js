@@ -654,8 +654,10 @@
       try {
         fetch(cfg.WEBHOOK_URL, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify({
+            page: "corporate",
             timestamp: new Date().toISOString(),
             priority,
             intent,
@@ -664,7 +666,10 @@
             phone,
             duration,
             moveIn,
-            notes
+            notes,
+            utm_source: utmSource,
+            utm_campaign: utmCampaign,
+            summary: message
           })
         }).catch(() => {});
       } catch (_) {}

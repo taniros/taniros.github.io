@@ -11,6 +11,6 @@ window.PORTAL_CONFIG = {
   CONTACT_EMAIL: "lexode@gmail.com",
   // Optionnel : collez ici votre Webhook Make.com / n8n / Zapier / Google Apps Script
   // pour enregistrer automatiquement chaque prospect dans Google Sheets / Notion
-  WEBHOOK_URL: "",
+  WEBHOOK_URL: "https://script.google.com/macros/s/AKfycbzCxCMholrQLmgsHCRoF36CFhdp7TyYO64pVMOjIURmaFeUOMsU6_kFUsraK0QGv64aFw/exec",
   PDF_FILENAME: "pro.pdf"
 };
