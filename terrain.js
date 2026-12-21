@@ -1,11 +1,11 @@
 (function () {
   const GALLERY = [
-    "assets/terrain/aerial-coralia.jpg",
-    "assets/terrain/aerial-parcelle.jpg",
-    "assets/terrain/villas-avenue.jpg",
-    "assets/terrain/villa-mitoyenne.jpg",
     "assets/terrain/parcelle-panneau.jpg",
-    "assets/terrain/cadre-villas.jpg"
+    "assets/terrain/cadre-villas.jpg",
+    "assets/terrain/villa-mitoyenne.jpg",
+    "assets/terrain/villas-avenue.jpg",
+    "assets/terrain/aerial-parcelle.jpg",
+    "assets/terrain/aerial-coralia.jpg"
   ];
 
   const I18N = {
