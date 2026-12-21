@@ -88,7 +88,18 @@
       optProm: "Promoteur / Constructeur",
       optInv: "Investisseur MRE / Étranger",
       optCash: "Comptant (Fonds propres)",
-      optBank: "Crédit Bancaire"
+      optBank: "Crédit Bancaire",
+      calcTitle: "Simulateur Projet Villa & Rentabilité (Indicatif)",
+      calcSub: "Comparez l'acquisition du terrain (300 m²) + construction sur mesure face au marché locatif et patrimonial du secteur Coralia.",
+      calcLblPlan: "Programme envisagé (R+1)",
+      optPlanFam: "Villa Familiale / MRE (~240 m² couverts · Standard)",
+      optPlanLux: "Villa Standing 5–6 Suites (~280 m² couverts + Piscine)",
+      calcLblUse: "Horizon d'exploitation",
+      optUseLong: "Location Résidentielle Longue Durée",
+      optUseShort: "Location Saisonnière Villa Suites (≈ 60% occ.)",
+      calcLand: "Coût Foncier (300 m² · Négociable)",
+      calcBuild: "Budget Total Estimé (Terrain + Constr.)",
+      calcRent: "Revenu Locatif Annuel Estimatif"
     },
     ar: {
       brandSub: "العقارات والأراضي المحفظة",
@@ -169,7 +180,18 @@
       optProm: "منعش عقاري / مقاول",
       optInv: "مستثمر / مغربي بالخارج (MRE)",
       optCash: "أداء نقدي مباشر",
-      optBank: "تمويل بنكي"
+      optBank: "تمويل بنكي",
+      calcTitle: "محاكي مشروع الفيلا والعائد التقديري (استرشادي)",
+      calcSub: "قارن تكلفة شراء البقعة (300 م²) + البناء على المقاس مع المردود الكرائي لفلل قطاع كوراليا المجاورة.",
+      calcLblPlan: "نوع البناء المقترح (R+1)",
+      optPlanFam: "فيلا عائلية / MRE (~240 م² مبنية · تشطيب جيد)",
+      optPlanLux: "فيلا استثمارية 5–6 أجنحة (~280 م² مبنية + مسبح)",
+      calcLblUse: "صيغة الاستغلال",
+      optUseLong: "كراء سكني طويل الأمد",
+      optUseShort: "كراء سياحي للأجنحة (~60% إشغال سنوي)",
+      calcLand: "ثمن البقعة (300 م² · قابل للتفاوض)",
+      calcBuild: "الميزانية التقديرية الإجمالية (الأرض + البناء)",
+      calcRent: "المدخول الكرائي السنوي التقديري"
     },
     en: {
       brandSub: "Land & Development Opportunities",
@@ -250,7 +272,18 @@
       optProm: "Developer / Builder",
       optInv: "MRE / International Investor",
       optCash: "Cash Buyer",
-      optBank: "Bank Financing"
+      optBank: "Bank Financing",
+      calcTitle: "Villa Build & Rental Yield Estimator (Indicative)",
+      calcSub: "Compare acquiring the 300 m² plot + custom build against active rental comps inside the Coralia row.",
+      calcLblPlan: "Target Build (R+1)",
+      optPlanFam: "Family / MRE Villa (~240 m² built · Standard)",
+      optPlanLux: "Investment Villa 5–6 Suites (~280 m² built + Pool)",
+      calcLblUse: "Operation Horizon",
+      optUseLong: "Long-Term Residential Lease",
+      optUseShort: "Seasonal Hospitality Villa (≈ 60% occ.)",
+      calcLand: "Land Acquisition (300 m² · Negotiable)",
+      calcBuild: "Est. Total Budget (Plot + Construction)",
+      calcRent: "Est. Annual Rental Income"
     }
   };
 
@@ -288,7 +321,29 @@
     document.getElementById("sumPriceTotal").textContent = isAr ? "2,310,000 درهم" : "2 310 000 MAD";
     document.getElementById("terrainPriceMain").textContent = isAr ? "2,310,000 درهم" : "2 310 000 MAD";
     document.getElementById("terrainPriceAlt").textContent = isAr ? "7,700 درهم/م² · قابل للتفاوض" : (lang === "en" ? "7,700 MAD/m² · Negotiable" : "7 700 MAD/m² · Prix négociable");
+    updateVillaCalc();
   }
+
+  function updateVillaCalc() {
+    const planEl = document.getElementById("villaPlan");
+    const useEl = document.getElementById("villaUse");
+    if (!planEl || !useEl) return;
+    const isLux = planEl.value === "luxury";
+    const isShort = useEl.value === "short";
+    const land = 2310000;
+    const total = isLux ? land + 1850000 : land + 1320000;
+    const annual = isLux ? (isShort ? 520000 : 360000) : (isShort ? 410000 : 300000);
+    const pct = ((annual / total) * 100).toFixed(1);
+    const unit = currentLang === "ar" ? " درهم" : " MAD";
+    const yr = currentLang === "ar" ? " / سنة" : (currentLang === "en" ? " / yr" : " / an");
+    document.getElementById("landCostOut").textContent = land.toLocaleString("fr-FR") + unit;
+    document.getElementById("totalProjectOut").textContent = "≈ " + total.toLocaleString("fr-FR") + unit;
+    document.getElementById("villaYieldOut").textContent = "≈ " + annual.toLocaleString("fr-FR") + unit + yr + " (~" + pct + "%)";
+  }
+  ["villaPlan", "villaUse"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("change", updateVillaCalc);
+  });
 
   renderGallery();
   const urlLang = new URLSearchParams(window.location.search).get("lang");

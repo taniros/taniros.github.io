@@ -233,6 +233,50 @@
       </div>
     </section>
 
+    <!-- Villa Development & Yield Estimator -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="calcTitle">Simulateur Projet Villa &amp; Rentabilité (Indicatif)</h2>
+            <p data-i18n="calcSub">Comparez l'acquisition du terrain (300 m²) + construction sur mesure face au marché locatif et patrimonial du secteur Coralia.</p>
+          </div>
+        </div>
+        <div class="calc-card">
+          <div class="calc-controls">
+            <div class="field">
+              <label for="villaPlan" data-i18n="calcLblPlan">Programme envisagé (R+1 / Sous-sol optionnel)</label>
+              <select id="villaPlan">
+                <option value="family" data-i18n="optPlanFam">Villa Familiale / MRE (~240 m² couverts · Standard)</option>
+                <option value="luxury" data-i18n="optPlanLux">Villa Standing 5–6 Suites (~280 m² couverts + Piscine)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="villaUse" data-i18n="calcLblUse">Horizon d'exploitation</label>
+              <select id="villaUse">
+                <option value="long" data-i18n="optUseLong">Location Résidentielle Longue Durée</option>
+                <option value="short" data-i18n="optUseShort">Location Saisonnière Villa Suites (≈ 60% occ.)</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-results">
+            <div class="calc-stat">
+              <span data-i18n="calcLand">Coût Foncier (300 m² · Négociable)</span>
+              <strong id="landCostOut">2 310 000 MAD</strong>
+            </div>
+            <div class="calc-stat">
+              <span data-i18n="calcBuild">Budget Total Estimé (Terrain + Constr.)</span>
+              <strong id="totalProjectOut">≈ 3 630 000 MAD</strong>
+            </div>
+            <div class="calc-stat highlight">
+              <span data-i18n="calcRent">Revenu Locatif Annuel Estimatif</span>
+              <strong id="villaYieldOut">≈ 300 000 MAD / an</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="localisation" class="section">
       <div class="container">
         <div class="section-header">
