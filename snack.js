@@ -52,7 +52,7 @@
       optsZone: "Contrat Clair · Zéro Investissement Travaux",
       optsTitle: "Avantages & Matériel Mis à Disposition",
       optDetail1: "Exploitation Immédiate : Aucun besoin d'acheter de matériel ni de monter des autorisations — la structure et la licence restent actives au nom du propriétaire.",
-      optDetail2: "Conditions Claires : Redevance mensuelle de 8 000 MAD / mois + caution de garantie de 50 000 MAD.",
+      optDetail2: "Conditions Claires : Redevance mensuelle de 9 000 MAD / mois + caution de garantie de 50 000 MAD.",
       optDetail3: "Fort Potentiel Journalier : Petit-déjeuner Beldi le matin, tacos/burgers/pizzas midi & soir, jus frais et commandes livraison (noté 5.0 ★ sur Google Maps).",
       equipTitle: "Matériel Professionnel Inclus :",
       eq1: "Comptoir réfrigéré Bienvenue LED, saladette inox multi-bacs, vitrine fruits & jus frais, présentoir vitré.",
@@ -71,7 +71,7 @@
       btnOpenMaps: "Ouvrir Google Maps",
       funnelBadge: "Gérants & Professionnels F&B",
       funnelTitle: "Candidature Gérance Libre & Visite",
-      funnelSub: "Vous avez de l'expérience en snacking, pizzeria ou restauration rapide ? Remplissez ce formulaire pour visiter ESPER FOOD et démarrer rapidement (8 000 MAD/mois + 50 000 MAD garantie).",
+      funnelSub: "Vous avez de l'expérience en snacking, pizzeria ou restauration rapide ? Remplissez ce formulaire pour visiter ESPER FOOD et démarrer rapidement (9 000 MAD/mois + 50 000 MAD garantie).",
       badgePro: "Profil Gérant Qualifié",
       hintPro: "Entretien et visite directe sur place avec inventaire complet du matériel.",
       directLines: "Ligne directe :",
@@ -131,7 +131,7 @@
       optsZone: "عقد واضح · بدون أي استثمار للتجهيز",
       optsTitle: "مميزات المشروع والتجهيزات المتوفرة",
       optDetail1: "اشتغال فوري: لا حاجة لشراء معدات أو استخراج رخص — الاسم والسجل والرخصة متوفرة وباسم المالك.",
-      optDetail2: "الشروط المالية: سومة شهرية 8,000 درهم + 50,000 درهم (5 مليون سنتيم) ضمانة.",
+      optDetail2: "الشروط المالية: سومة شهرية 9,000 درهم + 50,000 درهم (5 مليون سنتيم) ضمانة.",
       optDetail3: "مردودية يومية عالية: فطور بلدي صباحاً، تاكوس وبيتزا وبرغر وعصائر طازجة طوال اليوم مع تقييم 5.0 ★ على خرائط Google.",
       equipTitle: "أبرز التجهيزات المضمنة :",
       eq1: "كونتوار مبرد مضيء، سالاديت إينوكس، واجهة عرض الفواكه والعصائر الطازجة، وواجهة زجاجية.",
@@ -150,7 +150,7 @@
       btnOpenMaps: "فتح خرائط Google",
       funnelBadge: "المسيّرون ومحترفو المطعمة",
       funnelTitle: "طلب التسيير الحر وحجز زيارة",
-      funnelSub: "هل لديك خبرة في تسيير السناكات أو المطاعم؟ املأ النموذج للتواصل المباشر مع المالك والاتفاق على الزيارة (8,000 درهم/شهر + 50,000 درهم ضمانة).",
+      funnelSub: "هل لديك خبرة في تسيير السناكات أو المطاعم؟ املأ النموذج للتواصل المباشر مع المالك والاتفاق على الزيارة (9,000 درهم/شهر + 50,000 درهم ضمانة).",
       badgePro: "مرشح تسيير جاد",
       hintPro: "المعاينة وجرد التجهيزات متاحة فوراً بموعد مع المالك.",
       directLines: "الهاتف المباشر:",
@@ -210,7 +210,7 @@
       optsZone: "Clear Contract · Zero Build-Out Capex",
       optsTitle: "Operational Benefits & Equipment",
       optDetail1: "Immediate Operation: No build-out or licensing delays — active Esper Food entity & license stay in place.",
-      optDetail2: "Transparent Terms: 8,000 MAD / month + 50,000 MAD refundable security deposit.",
+      optDetail2: "Transparent Terms: 9,000 MAD / month + 50,000 MAD refundable security deposit.",
       optDetail3: "All-Day Revenue: Traditional Ftour Beldi breakfast, burgers/tacos/pizza, fresh juices & delivery.",
       equipTitle: "Included Equipment Highlights:",
       eq1: "LED Bienvenue display counter, stainless saladette, fresh juice/fruit vitrine, cold prep station.",
@@ -229,7 +229,7 @@
       btnOpenMaps: "Open Google Maps",
       funnelBadge: "F&B Operators & Managers",
       funnelTitle: "Gérance Libre Application & Viewing",
-      funnelSub: "Experienced in snack, pizza or fast-casual management? Apply below to tour ESPER FOOD (8,000 MAD/mo + 50,000 MAD deposit).",
+      funnelSub: "Experienced in snack, pizza or fast-casual management? Apply below to tour ESPER FOOD (9,000 MAD/mo + 50,000 MAD deposit).",
       badgePro: "Qualified F&B Operator",
       hintPro: "Direct on-site viewing and equipment inventory walkthrough with the owner.",
       directLines: "Direct line:",
@@ -283,9 +283,9 @@
     });
     document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
     const isAr = lang === "ar";
-    document.getElementById("sumPriceRent").textContent = isAr ? "8,000 درهم/شهر" : (lang === "en" ? "8,000 MAD/mo" : "8 000 MAD/mois");
+    document.getElementById("sumPriceRent").textContent = isAr ? "9,000 درهم/شهر" : (lang === "en" ? "9,000 MAD/mo" : "9 000 MAD/mois");
     document.getElementById("sumPriceGar").textContent = isAr ? "50,000 درهم" : "50 000 MAD";
-    document.getElementById("snackPriceMain").textContent = isAr ? "8,000 درهم / شهر" : (lang === "en" ? "8,000 MAD / mo" : "8 000 MAD / mois");
+    document.getElementById("snackPriceMain").textContent = isAr ? "9,000 درهم / شهر" : (lang === "en" ? "9,000 MAD / mo" : "9 000 MAD / mois");
     document.getElementById("snackPriceAlt").textContent = isAr ? "الضمانة : 50,000 درهم · مجهز بالكامل" : (lang === "en" ? "Deposit: 50,000 MAD · Turnkey" : "Garantie : 50 000 MAD · Tout équipé");
   }
 
@@ -329,7 +329,7 @@
     const utmSource = params.get("utm_source") || "direct";
 
     const message = [
-      "🍔 *CANDIDATURE GÉRANCE LIBRE — ESPER FOOD (8 000 MAD/mois)*",
+      "🍔 *CANDIDATURE GÉRANCE LIBRE — ESPER FOOD (9 000 MAD/mois)*",
       "• *Nom :* " + buyer,
       "• *Téléphone :* " + phone,
       "• *Expérience :* " + exp,
@@ -342,7 +342,7 @@
       fetch(cfg.WEBHOOK_URL, {
         method: "POST", mode: "no-cors",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify({ page: "snack-gerance", type: "SNACK_GERANCE_LEAD", timestamp: new Date().toISOString(), priority: "GERANT_QUALIFIE", property: "Snack Esper Food - Gérance Libre 8 000 MAD/mois", buyer, phone, goal: exp, notes: startWhen + " | " + notes, utm_source: utmSource, summary: message })
+        body: JSON.stringify({ page: "snack-gerance", type: "SNACK_GERANCE_LEAD", timestamp: new Date().toISOString(), priority: "GERANT_QUALIFIE", property: "Snack Esper Food - Gérance Libre 9 000 MAD/mois", buyer, phone, goal: exp, notes: startWhen + " | " + notes, utm_source: utmSource, summary: message })
       }).catch(() => {});
     }
     const waUrl = "https://wa.me/" + cfg.WHATSAPP_NUMBER.replace(/[^0-9]/g, "") + "?text=" + encodeURIComponent(message);
